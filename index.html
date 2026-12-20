@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow - Todo App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">TaskFlow.</h2>
+
+            <p class="menu-title">MENU</p>
+
+            <nav>
+                <button class="nav-btn active" data-filter="all">
+                    <span>▣</span> All Tasks
+                </button>
+
+                <button class="nav-btn" data-filter="pending">
+                    <span>◷</span> Pending
+                </button>
+
+                <button class="nav-btn" data-filter="completed">
+                    <span>✓</span> Completed
+                </button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Stay focused.</p>
+                <small>One task at a time.</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>My Tasks</h1>
+                    <p>Manage your daily activities.</p>
+                </div>
+
+                <button id="themeBtn" class="theme-btn">
+                    🌙
+                </button>
+
+            </header>
+
+
+            <!-- STATISTICS -->
+            <section class="stats">
+
+                <div class="stat-card">
+                    <p>Total Tasks</p>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pendingTasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+
+            </section>
+
+
+            <!-- ADD TASK -->
+            <section class="task-form">
+
+                <h2>Add New Task</h2>
+
+                <form id="taskForm">
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What needs to be done?"
+                        required
+                    >
+
+                    <select id="categoryInput">
+                        <option value="Personal">Personal</option>
+                        <option value="Work">Work</option>
+                        <option value="Study">Study</option>
+                    </select>
+
+                    <select id="priorityInput">
+                        <option value="Low">Low Priority</option>
+                        <option value="Medium">Medium Priority</option>
+                        <option value="High">High Priority</option>
+                    </select>
+
+                    <input type="date" id="dateInput">
+
+                    <button type="submit" id="submitBtn">
+                        + Add Task
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- TASK LIST -->
+            <section class="tasks-section">
+
+                <div class="tasks-heading">
+                    <h2>My Activity</h2>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search tasks..."
+                    >
+                </div>
+
+                <div id="taskList" class="task-list">
+
+                    <!-- Tasks will appear here -->
+
+                </div>
+
+                <p id="emptyMessage" class="empty-message">
+                    No tasks found. Add your first task!
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
